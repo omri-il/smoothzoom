@@ -117,10 +117,13 @@ Stored at `%APPDATA%\SmoothZoom\settings.json`. Defaults:
 
 ---
 
-## Control from other programs (Start menu, pen button)
-⚠️ **The OBS dashboard no longer controls this app** (2026-09-28, Omri: "I want to have a
-separation between the tools"). Its remote's ring / draw / laser / clear row and its
-`smooth.py` were removed; the hotkeys, the tray and the Start menu replace them.
+## Control from other programs (OBS remote, Start menu, pen button)
+**The OBS dashboard's remote drives the ring again** (since 2026-10-18; Omri reversed
+2026-09-28's "I want to have a separation between the tools" with "I want it all from there").
+The ◎ button on the remote's main screen sends `ring toggle` through OBS-dashboard's
+`smooth.py`, beside SmoothDraw's ✏️ pen · ➡️ arrow · 🔴 laser · ↶ undo · 🧹 clear (SmoothDraw
+CLAUDE.md). It works from his phone too, over Tailscale. The hotkeys, the tray, the Start menu
+and the pad work as before.
 
 SmoothZoom is controlled from outside through a **named pipe** (`src/Shared/ControlPipe.cs`,
 linked into the csproj; the same file is in the SmoothDraw repo for its pipe). One text
