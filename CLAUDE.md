@@ -1,5 +1,15 @@
 # SmoothZoom
 
+🪦 **Retired 2026-10-18: the ring moved into SmoothDraw; nothing installs from here.** Omri: "I
+don't use SmoothZoom; the only thing I want from it is the ring. Move it into SmoothDraw and we
+can say goodbye to SmoothZoom." The ring, its click ripple, Ctrl+Alt+H and the pipe's
+`ring toggle` / `ring on` / `ring off` are SmoothDraw's now (`\\.\pipe\SmoothDraw.control`, its
+CLAUDE.md → "The cursor ring"); the zoom and the OBS recording watcher were not carried over.
+SmoothDraw still reads this app's `%APPDATA%\SmoothZoom\settings.json` for ring values it does
+not set itself (the laptop's size 60), so keep that file. Still installed: the home PC
+(`E:\apps\SmoothTools`, task "SmoothTools"), and the laptop until it is removed there (it
+has not run on the laptop since Smart App Control blocked it, 2026-10-10). Kept for its history.
+
 WPF desktop tool for video tutorial recording: smooth screen zoom and a cursor ring.
 Why things are the way they are (dated incidents and decisions): `CHANGELOG.md`, not auto-loaded.
 

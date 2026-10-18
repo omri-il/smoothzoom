@@ -5,6 +5,11 @@ keeps the rules; this file keeps why they exist — the dated incidents and deci
 them. Newest first. Git history has the full detail. Entries before 2026-09-28 cover both
 apps, from when SmoothAnnotate (now SmoothDraw, its own repo) lived here too.
 
+## 2026-10-18 — retired: the ring moved into SmoothDraw
+- Omri used only the ring. It was ported to SmoothDraw as it was (look, ripple, Ctrl+Alt+H, the
+  `ring …` pipe commands, now on `SmoothDraw.control`), and the OBS dashboard's ◎ switched to that
+  pipe. The zoom and the recording watcher (auto-on, off since 2026-09-28) were left behind.
+
 ## 2026-09-29 (evening) — the ring came on in a laptop recording; the laptop's "60" was never real
 
 Omri, after a 30-minute OBS recording on the laptop: the ring turned on "without me
